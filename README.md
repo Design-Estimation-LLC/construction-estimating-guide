@@ -1,3 +1,4 @@
+[Sample.pdf](https://github.com/user-attachments/files/35480878/Sample.pdf)
 <h1 align="center">Construction Estimating Guide</h1>
 
 <p align="center">
